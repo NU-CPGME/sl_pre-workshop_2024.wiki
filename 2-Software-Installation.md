@@ -112,17 +112,22 @@ In this process we are using the program `wget` to download a file from a web ad
     rm rstudio-2023.12.1-402-amd64.deb  
     ```
     
-    You may see an error message at the end of this installation. It's OK to ignore as long as you see that "RStudio" is in your menu under the "Programming" section and that you can open it.
+    You may see an error message at the end of this installation:  
     
+    `Download is performed unsandboxed as root as file 'home/pathogen/rstudio-2023.12.1-402-amd64.deb' couldn't be accessed by user '_apt'. - pkgAcquire::Run (13: Permission denied)`   
+    
+    It's OK to ignore as long as you see that "RStudio" is in your menu under the "Programming" section and that you can open it.
+    
+    Click "Ignore Update" when opening RStudio and quit the program.
     
 <a name="rpackages"></a>These next commands install the R packages that are required for the **R Basics** exercises later in the workshop.  
-<img src="images/warn.png" width="30"> **WARNING:** This installation is fairly long, up to an hour or more.
+<img src="images/warn.png" width="25"> **WARNING:** This installation is fairly long, up to an hour or more.
 
 * In terminal (*not* Rstudio):   
 
     ```Shell
     sudo Rscript -e 'install.packages(c("tidyverse", "ggsci", "ape", "RColorBrewer", 
-    "lubridate", "ggpubr", "rlang", "BiocManager"));
+    "lubridate", "ggpubr", "rlang", "TreeTools", "BiocManager"));
     library(BiocManager);
     BiocManager::install(c("ggtree", "ggtreeExtra", "treeio"))'
     ```
