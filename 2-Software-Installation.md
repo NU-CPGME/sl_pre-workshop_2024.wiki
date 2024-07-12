@@ -26,6 +26,8 @@ Both terminal application ("QTerminal") and firefox can be found in the menu on 
 
 ### If you open this page in the Firefox browser in your VM, you'll be able to easily copy and paste the commands below into the terminal and click on installation links.
 
+# [bit.ly/SL-preworkshop](https://bit.ly/SL-preworkshop)
+
 ---
 
 # Software to Install
