@@ -33,11 +33,11 @@ To prepare your personal computer for the exercises in the workshop, please foll
 
 -- 
 
-### PART 1 - [1-Computer Requirements and Virtual Machine Setup](Computer-Requirements-and-Virtual-Machine-Setup)
+### PART 1 - [Computer Requirements and Virtual Machine Setup](1-Computer-Requirements-and-Virtual-Machine-Setup)
 
 
 
-### PART 2 - [2-Software Installation](Software-Installation)
+### PART 2 - [Software Installation](2-Software-Installation)
 
 
 

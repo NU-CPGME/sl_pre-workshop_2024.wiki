@@ -73,7 +73,7 @@ Follow the steps below to emulate Lubunt AMD using UTM.
 
 18. After completing the updates, you must either shutdown or reboot the VM. To do so, click the blue bird icon in the bottom left of the screen to bring up the menu, then hover over "Leave", then click either "Reboot" or "Shutdown".
 
-    <img src="images/Lubuntu_reboot.png">   
+    <img src="images/lubuntu_reboot.png">   
  
 
 **[Back to table of contents](Home)**
