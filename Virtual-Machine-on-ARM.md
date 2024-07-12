@@ -10,7 +10,7 @@ Currently VirtualBox is not available for newer Macs running ARM M1, M2, or M3 (
 
 Another problem is that many of the standard software packages we use here do not have ARM processor versions available or easily found. To follow along with the exercises in this workshop you'll have to emulate an Intel / AMD processor using UTM. The emulation means that software installation and / or exercises will run at least a little bit slower than when run natively on an Intel / AMD processor. 
 
-Follow the steps below to emulate Lubunt AMD using UTM.
+Follow the steps below to emulate Lubuntu AMD using UTM.
 
 ---
 1. Download and install <a href="https://github.com/utmapp/UTM/releases/latest/download/UTM.dmg"><img src="images/utm.png" width="25"/>**UTM**</a>. 
@@ -27,7 +27,7 @@ Follow the steps below to emulate Lubunt AMD using UTM.
 
     <img src="images/utm_emu_2.png" width="400">
     
-5. Click the "Linux" option (next to the penguin) and on the next screen click "Browse..." to find the "ubuntu-22.04.4-live-server-amd64.iso" file you downloaded in step 2 above. Leave "Boot from kernal image" **UN**checked. Click "Continue".
+5. Click the "Linux" option (next to the penguin) and on the next screen click "Browse..." to find the "ubuntu-22.04.4-live-server-amd64.iso" file you downloaded in step 2 above. Leave "Boot from kernel image" **UN**checked. Click "Continue".
 
     <img src="images/utm_emu_4.png" width="400">
 
@@ -41,7 +41,7 @@ Follow the steps below to emulate Lubunt AMD using UTM.
 	
 8. Click "Continue" on the "Shared Directory" screen (don't set up a shared directory)
 
-9. Change the name to to "Pathogen" and click "Save" on the "Summary" screen. 
+9. Change the name to "Pathogen" and click "Save" on the "Summary" screen. 
 
     <img src="images/utm_emu_7.png" width="400">
 

@@ -12,7 +12,7 @@ While the software and analyses used in this workshop can be installed and perfo
 
 To try to minimize an otherwise frustrating and time-consuming process, we will instead be using a [virtual machine (VM)](https://www.vmware.com/topics/glossary/content/virtual-machine.html). Basically this is a "computer within a computer" with its own operating system, software, and functions completely independent of the "host" operating system of your laptop or desktop computer.
 
-As a result, everyone in the workshp will be using essentially the same computer. The workshop excercises should run the same for everyone without software conflicts or errors that would reqiuire a lot of time to troubleshoot. 
+As a result, everyone in the workshop will be using essentially the same computer. The workshop exercises should run the same for everyone without software conflicts or errors that would require a lot of time to troubleshoot. 
 
 To maintain universality, we will be limiting the memory and storage of the virtual machine (4 Gb RAM, max of 30 Gb of hard disk storage). This limits the usefulness of the virtual machine we create here beyond the workshop exercises.  
 

@@ -29,7 +29,7 @@ In this workshop we will be discussing and demonstrating the generation and bioi
 
 As we will be conducting example analyses during the workshop, participants are encouraged to bring a laptop computer to follow along and receive in-person assistance with the exercises if needed. 
 
-To prepare your personal computer for the exercises in the workshop, please follow the instructions on the pages below. **There will not be time provided during the workshp sessions to conduct these set up steps and they can be time consuming, so please complete them prior to attending.** 
+To prepare your personal computer for the exercises in the workshop, please follow the instructions on the pages below. **There will not be time provided during the workshop sessions to conduct these set up steps and they can be time consuming, so please complete them prior to attending.** 
 
 -- 
 

@@ -10,7 +10,7 @@
 
 **Windows 10 or 11 usually have virtualization turned on by default, so this step is usually not necessary**. If you have an older system and/or try to follow the instructions below and receive an error from VirtualBox that says "VT-x is disabled in the BIOS for all CPU modes" or a similar message, you may have to change some BIOS settings to enable virtualization. This is a little different for each processor or computer manufacturer, but some general instructions for enabling this setting can be found [here](https://support.microsoft.com/en-us/windows/enable-virtualization-on-windows-11-pcs-c5578302-6e43-4b4b-a449-8ced115f58e1) for Windows 11 or [here](https://www.simplilearn.com/enable-virtualization-windows-10-article#how_to_enable_virtualization_in_windows_1011) or [here](https://www.minitool.com/news/enable-virtualization-windows-10.html) for Windows 10. 
 
-### Intallation instructions:
+### Installation instructions:
 
 1. Download and install <a href="https://www.virtualbox.org/"><img src="images/vb.png" width="50"/>**VirtualBox**</a> for your system.
 
