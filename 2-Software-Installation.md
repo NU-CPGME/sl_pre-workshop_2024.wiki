@@ -118,6 +118,8 @@ In this process we are using the program `wget` to download a file from a web ad
     
     It's OK to ignore as long as you see that "RStudio" is in your menu under the "Programming" section and that you can open it.
     
+    <img src="images/lubuntu_rstudio.png" width="40%">
+    
     Click "Ignore Update" when opening RStudio and quit the program.
     
 <a name="rpackages"></a>These next commands install the R packages that are required for the **R Basics** exercises later in the workshop.  
