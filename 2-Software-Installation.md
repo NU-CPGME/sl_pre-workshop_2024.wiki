@@ -22,7 +22,7 @@ Although the software that can be installed with `apt` is extensive, it is not c
 
 Both terminal application ("QTerminal") and firefox can be found in the menu on the bottom left of the screen:
 
-<img src="images/Lubuntu_terminal.png" width="49%"> &nbsp; <img src="images/Lubuntu-firefox.png" width="47.6%">
+<img src="images/lubuntu_terminal.png" width="49%"> &nbsp; <img src="images/Lubuntu-firefox.png" width="47.6%">
 
 ### If you open this page in the Firefox browser in your VM, you'll be able to easily copy and paste the commands below into the terminal and click on installation links.
 
@@ -39,7 +39,7 @@ Both terminal application ("QTerminal") and firefox can be found in the menu on 
 * You will first need to install the Canberra GTK modules in terminal using apt:
 
     ```Shell
-    sudo apt install libcanberra-gtk-module
+    sudo apt -y install libcanberra-gtk-module
     ```
 
 * Use Firefox to download the **Linux 64-bit** version of Tablet from [https://ics.hutton.ac.uk/tablet/download-tablet/](https://ics.hutton.ac.uk/tablet/download-tablet/)
@@ -62,7 +62,7 @@ Both terminal application ("QTerminal") and firefox can be found in the menu on 
 * In terminal:
      
      ```Shell
-     sudo apt install figtree
+     sudo apt -y install figtree
      ```
 
 
@@ -73,7 +73,7 @@ Both terminal application ("QTerminal") and firefox can be found in the menu on 
 * In terminal:
 
     ```Shell
-    sudo apt install seaview
+    sudo apt -y install seaview
     ```
 
 ## 4. R <a href="https://www.r-project.org/"><img src="images/Rlogo.svg" width="50"/></a> &nbsp; and RStudio <a href="https://posit.co/download/rstudio-desktop/"><img src="images/rstudio-icon.png" width="50"/></a> 
