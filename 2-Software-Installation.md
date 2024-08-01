@@ -135,59 +135,60 @@ In this process we are using the program `wget` to download a file from a web ad
     ```
 ##In case of a weak internet connection, you may try the following codes in the order provided.
 
-    ```
-    sudo Rscript -e 'install.packages("tidyverse")'
-    ```
+```
+sudo Rscript -e 'install.packages("tidyverse")'
+```
 
-    ```
-    sudo Rscript -e 'install.packages("ggsci")'
-    ```
+```
+sudo Rscript -e 'install.packages("ggsci")'
+```
 
-    ```
-    sudo Rscript -e 'install.packages("ape")'
-    ```
+```
+sudo Rscript -e 'install.packages("ape")'
+```
 
-    ```
-    sudo Rscript -e 'install.packages("RColorBrewer")'
-    ```
+```
+sudo Rscript -e 'install.packages("RColorBrewer")'
+```
 
-    ```
-    sudo Rscript -e 'install.packages("lubridate")'
-    ```
+```
+sudo Rscript -e 'install.packages("lubridate")'
+```
 
-    ```
-    sudo Rscript -e 'install.packages("ggpubr")'
-    ```
+```
+sudo Rscript -e 'install.packages("ggpubr")'
+```
 
-    ```
-    sudo Rscript -e 'install.packages("rlang")'
-    ```
+```
+sudo Rscript -e 'install.packages("rlang")'
+```
 
-    ```
-    sudo Rscript -e 'install.packages("TreeTools")'
-    ```
+```
+sudo Rscript -e 'install.packages("TreeTools")'
+```
 
-    ```
-    sudo Rscript -e 'install.packages("BiocManager")'
-    ```
+```
+sudo Rscript -e 'install.packages("BiocManager")'
+```
 
-    ```
-    sudo Rscript -e 'library(BiocManager); BiocManager::install("ggtree")'
-    ```
+```
+sudo Rscript -e 'library(BiocManager); BiocManager::install("ggtree")'
+```
 
 
-    ```
-    sudo Rscript -e 'library(BiocManager); BiocManager::install("ggtreeExtra")'
-    ```
+```
+sudo Rscript -e 'library(BiocManager); BiocManager::install("ggtreeExtra")'
+```
 
-    ```
-    sudo Rscript -e 'library(BiocManager); BiocManager::install("treeio")'
-    ```
+```
+sudo Rscript -e 'library(BiocManager); BiocManager::install("treeio")'
+```
+
 ###*13-If the above code did not work copy and paste below to install treeio 
 
-    ```
-    sudo Rscript -e 'library(BiocManager); BiocManager::install("treeio", force = TRUE);BiocManager::install(ask = FALSE)'
-    ```
+```
+sudo Rscript -e 'library(BiocManager); BiocManager::install("treeio", force = TRUE);BiocManager::install(ask = FALSE)'
+```
 
 
 ---
