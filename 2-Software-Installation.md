@@ -133,6 +133,61 @@ In this process we are using the program `wget` to download a file from a web ad
     library(BiocManager);
     BiocManager::install(c("ggtree", "ggtreeExtra", "treeio"))'
     ```
+##In case of a weak internet connection, you may try the following codes in the order provided.
+    ```Shell
+    sudo Rscript -e 'install.packages("tidyverse")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'install.packages("ggsci")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'install.packages("ape")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'install.packages("RColorBrewer")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'install.packages("lubridate")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'install.packages("ggpubr")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'install.packages("rlang")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'install.packages("TreeTools")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'install.packages("BiocManager")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'library(BiocManager); BiocManager::install("ggtree")'
+    ```
+
+
+    ```Shell
+    sudo Rscript -e 'library(BiocManager); BiocManager::install("ggtreeExtra")'
+    ```
+
+    ```Shell
+    sudo Rscript -e 'library(BiocManager); BiocManager::install("treeio")'
+    ```
+###*13-If the above code did not work copy and paste below to install treeio 
+
+    ```Shell
+    sudo Rscript -e 'library(BiocManager); BiocManager::install("treeio", force = TRUE);BiocManager::install(ask = FALSE)'
+    ```
+
 
 ---
 
